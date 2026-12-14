@@ -1,1 +1,0 @@
-# havl-rsoppgave-veiledning-katta-
